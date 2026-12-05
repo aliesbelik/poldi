@@ -247,6 +247,7 @@ scoop install poldi/<app>
 - [lsoff](https://github.com/yutat23/lsoff) - A CLI / TUI utility to display listening TCP/UDP ports.
 - [lstr](https://github.com/bgreenwell/lstr) - A fast, minimalist directory tree viewer, written in Rust.
 - [meteor](https://github.com/stefanlogue/meteor) - A highly configurable CLI tool for writing Conventional Commits.
+- [mq-tui](https://github.com/harehare/mq-tui) - A TUI for the `mq` Markdown processor.
 - [neohtop-cli](https://github.com/Abdenasser/neohtop-cli) - A cross-platform terminal process monitor with btop-style visualizations.
 - [oq](https://github.com/plutov/oq) - A terminal-based OpenAPI Specification viewer.
 - [omnidiff](https://github.com/ivankovic/omnidiff) - Fast, robust, accurate content-aware diffing.
