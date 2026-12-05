@@ -247,7 +247,6 @@ scoop install poldi/<app>
 - [lsoff](https://github.com/yutat23/lsoff) - A CLI / TUI utility to display listening TCP/UDP ports.
 - [lstr](https://github.com/bgreenwell/lstr) - A fast, minimalist directory tree viewer, written in Rust.
 - [meteor](https://github.com/stefanlogue/meteor) - A highly configurable CLI tool for writing Conventional Commits.
-- [mq](https://github.com/harehare/mq) - `jq`-like command-line tool for markdown processing.
 - [neohtop-cli](https://github.com/Abdenasser/neohtop-cli) - A cross-platform terminal process monitor with btop-style visualizations.
 - [oq](https://github.com/plutov/oq) - A terminal-based OpenAPI Specification viewer.
 - [omnidiff](https://github.com/ivankovic/omnidiff) - Fast, robust, accurate content-aware diffing.
@@ -411,6 +410,7 @@ scoop install poldi/<app>
 - [markview](https://github.com/szdytom/markview) - Migrated, use `extras/markview`.
 - [mcat](https://github.com/Skardyy/mcat) - Migrated, use `main/mcat`.
 - [mdcat](https://github.com/BIRSAx2/mdcat) - Migrated, use `main/mdcat`.
+- [mq](https://github.com/harehare/mq) - Migrated, use `main/mq`.
 - [mqtt-cli](https://github.com/hivemq/mqtt-cli) - Migrated, use `extras/mqtt-cli`.
 - [nbping](https://github.com/hanshuaikang/nping) - Migrated, use `main/nbping`.
 - [octosql](https://github.com/cube2222/octosql) - Migrated, use `main/octosql`.
