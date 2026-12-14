@@ -295,7 +295,6 @@ scoop install poldi/<app>
 - [cidr](https://github.com/bschaatsbergen/cidr) - A CLI tool to perform various actions on CIDR ranges.
 - [dnsping](https://github.com/fortio/dnsping) - DNS ping utility to check packet loss and latency issues with DNS servers.
 - [dnstrace](https://github.com/rs/dnstrace) - A DNS resolution tracing tool, performs a DNS resolution by tracing the delegation path from the root name servers, and by following the CNAME chain.
-- [dnsx](https://github.com/projectdiscovery/dnsx) - A fast and multi-purpose DNS toolkit allow to run multiple DNS queries using `retryabledns` library.
 - [doh](https://github.com/mxssl/doh) - Simple DNS-over-HTTPS CLI client for Cloudflare.
 - [dstp](https://github.com/ycd/dstp) - Run common networking tests against any site.
 - [dt](https://github.com/42wim/dt) - DNS tool to display information about your domain.
@@ -388,6 +387,7 @@ scoop install poldi/<app>
 - [diffnav](https://github.com/dlvhdr/diffnav) - Migrated, use `main/diffnav`.
 - [dnslookup](https://github.com/ameshkov/dnslookup) - Migrated, use `main/dnslookup`.
 - [dnsproxy](https://github.com/AdguardTeam/dnsproxy) - Migrated, use `main/dnsproxy`.
+- [dnsx](https://github.com/projectdiscovery/dnsx) - Migrated, use `main/dnsx`.
 - [doggo](https://github.com/mr-karan/doggo) - Migrated, use `main/doggo`.
 - [dyff](https://github.com/homeport/dyff) - Migrated, use `main/dyff`.
 - [eget](https://github.com/zyedidia/eget) - Migrated, use `extras/eget`.
