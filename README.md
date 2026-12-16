@@ -139,7 +139,6 @@ scoop install poldi/<app>
 - [ghdl](https://github.com/yaonyan/ghdl) - A convenient way to download GitHub release binaries from the command line.
 - [ghir](https://github.com/suzuki-shunsuke/ghir) - A CLI making GitHub Releases immutable.
 - [ghs](https://github.com/sonatard/ghs) - A CLI utility for searching GitHub repository.
-- [gickup](https://github.com/cooperspencer/gickup) - A tool to clone/mirror cloud Git repositories.
 - [giff](https://github.com/bahdotsh/giff) - A terminal-based Git diff viewer with interactive rebase capabilities.
 - [git-extras](https://github.com/tj/git-extras) - Git utilities: repo summary, repl, changelog population, author commit percentages and more.
 - [git-sync](https://github.com/AkashRajpurohit/git-sync) - A CLI tool to backup and sync your Git repositories.
@@ -395,6 +394,7 @@ scoop install poldi/<app>
 - [fresh](https://github.com/sinelaw/fresh) - Migrated, use `main/fresh`.
 - [ghgrab](https://github.com/abhixdd/ghgrab) - Migrated, use `main/ghgrab`.
 - [ghz](https://github.com/bojand/ghz) - Migrated, use `main/ghz`.
+- [gickup](https://github.com/cooperspencer/gickup) - Migrated, use `main/gickup`.
 - [gojq](https://github.com/itchyny/gojq) - Migrated, use `main/gojq`.
 - [gotop](https://github.com/xxxserxxx/gotop) - Migrated, use `main/gotop`.
 - [gut](https://github.com/julien040/gut) - Migrated, use `main/gut`.
