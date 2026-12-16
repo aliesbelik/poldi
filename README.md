@@ -215,7 +215,6 @@ scoop install poldi/<app>
 - [gocloc](https://github.com/hhatto/gocloc) - A little fast cloc (Count Lines Of Code), written in Go.
 - [godap](https://github.com/Macmod/godap) - A complete TUI for LDAP.
 - [godu](https://github.com/viktomas/godu) - Simple CLI utility helping to discover large files/folders.
-- [gojq](https://github.com/itchyny/gojq) - Pure Go implementation of `jq`.
 - [gokey](https://github.com/cloudflare/gokey) - A simple vaultless password manager in Go.
 - [gomi](https://github.com/babarot/gomi) - A simple CLI trash tool, written in Go.
 - [got](https://github.com/melbahja/got) - Simple and fast concurrent downloade, written in Go.
@@ -396,6 +395,7 @@ scoop install poldi/<app>
 - [fresh](https://github.com/sinelaw/fresh) - Migrated, use `main/fresh`.
 - [ghgrab](https://github.com/abhixdd/ghgrab) - Migrated, use `main/ghgrab`.
 - [ghz](https://github.com/bojand/ghz) - Migrated, use `main/ghz`.
+- [gojq](https://github.com/itchyny/gojq) - Migrated, use `main/gojq`.
 - [gotop](https://github.com/xxxserxxx/gotop) - Migrated, use `main/gotop`.
 - [gut](https://github.com/julien040/gut) - Migrated, use `main/gut`.
 - [hl](https://github.com/pamburus/hl) - Migrated, use `main/hl`.
