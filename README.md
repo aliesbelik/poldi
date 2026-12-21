@@ -272,6 +272,7 @@ scoop install poldi/<app>
 - [swpui](https://github.com/beeb/swpui) - A TUI utility to search and replace text, with a focus on ergonomics, speed and case-awareness in source code.
 - [tdu](https://github.com/josephpaul0/tdu) - Top Disk Usage, a command-line tool to estimate the disk space occupied by all files in a given path.
 - [termframe](https://github.com/pamburus/termframe) - Terminal output SVG screenshot tool.
+- [textql](https://github.com/dinedal/textql) - Execute SQL against structured text like CSV or TSV.
 - [treemd](https://github.com/epistates/treemd) - A (TUI/CLI) markdown navigator with tree-based structural navigation.
 - [unfurl](https://github.com/tomnomnom/unfurl) - Pull out bits of URLs provided on stdin.
 - [waitforit](https://github.com/maxclaus/waitforit) - Wait until an address becomes available.
